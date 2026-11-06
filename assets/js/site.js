@@ -135,6 +135,20 @@
     (function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
       var f = d.getElementsByTagName(s)[0], j = d.createElement(s); j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i; f.parentNode.insertBefore(j, f);
     })(window, document, 'script', 'dataLayer', GTM_ID);
+    loadPixel();
+  }
+  /* Meta Pixel "Proclassic Web" — loaded only after cookie consent, together with GTM.
+     Quote submissions send Lead (lead form code below); WhatsApp / call / email clicks send Contact. */
+  var META_PIXEL_ID = '484200147789315';
+  function loadPixel() {
+    if (window.fbq) return;
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = [];
+      t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+    window.fbq('init', META_PIXEL_ID);
+    window.fbq('track', 'PageView');
   }
   var banner = document.getElementById('pc-cookie-banner');
   var status = read('pc_consent_status');
@@ -157,6 +171,7 @@
     else if (/^tel:/i.test(href)) ev = 'phone_click';
     else if (/^mailto:/i.test(href)) ev = 'email_click';
     if (!ev) return;
+    if (window.fbq) fbq('track', 'Contact', { content_name: ev });
     var label = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100);
     var sec = a.closest('section,header,footer');
     gtag('event', ev, { link_text: label, link_url: href.split('?')[0], page_location: location.href, section: sec ? (sec.className || sec.tagName).toString().split(' ')[0] : '' });
