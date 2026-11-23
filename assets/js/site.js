@@ -137,9 +137,9 @@
     })(window, document, 'script', 'dataLayer', GTM_ID);
     loadPixel();
   }
-  /* Meta Pixel "Proclassic Web" — loaded only after cookie consent, together with GTM.
+  /* Meta Pixel 1737417821142405 (replaced Proclassic Web 484200147789315 on 23 Nov 2026) — loaded only after cookie consent, together with GTM.
      Quote submissions send Lead (lead form code below); WhatsApp / call / email clicks send Contact. */
-  var META_PIXEL_ID = '484200147789315';
+  var META_PIXEL_ID = '1737417821142405';
   function loadPixel() {
     if (window.fbq) return;
     !function (f, b, e, v, n, t, s) {
