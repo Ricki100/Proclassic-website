@@ -14,8 +14,8 @@
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
-try{ if(localStorage.getItem('pc_consent_status')==='granted'){ gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}); } }catch(e){}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',wait_for_update:500});
+try{ if(localStorage.getItem('pc_consent_status')==='granted'){ gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}); } else if(localStorage.getItem('pc_consent_status')==='denied'){ gtag('consent','update',{analytics_storage:'denied'}); } }catch(e){}
 gtag('js', new Date()); gtag('config','G-01BDQ5DF87',{page_title:'Cookie Policy'});
 addEventListener('load',function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-01BDQ5DF87';document.head.appendChild(s);});
 </script>
@@ -46,7 +46,7 @@ addEventListener('load',function(){var s=document.createElement('script');s.asyn
     <p>Cookies are small files a website stores in your browser. This page lists what proclassicgroup.com stores and lets you change your choice. For how we use personal information in general, see our <a href="/privacy-policy/">Privacy Policy</a>.</p>
 
     <h2>Your choice</h2>
-    <p>When you first visit, a banner asks whether you accept analytics cookies. Google Analytics cookies are only set after you click <em>Accept</em>. If you click <em>Decline</em>, they are not set, and Google may only receive basic signals that a page was viewed, without cookies.</p>
+    <p>We use Google Analytics to count visits and see which pages are useful. It runs when you arrive on the site. When you first visit, a banner also asks whether you accept advertising measurement. Meta (Facebook) Pixel and Google Tag Manager are only loaded after you click <em>Accept</em>. If you click <em>Decline</em>, we turn off Google Analytics cookies as well, and Google may only receive basic signals that a page was viewed, without cookies.</p>
     <p><button type="button" class="btn btn--sm" id="pc-cookie-reset">Change my cookie choice</button> <span id="pc-cookie-now" style="margin-left:10px;color:var(--muted)"></span></p>
 
     <h2>What we store</h2>
@@ -55,11 +55,12 @@ addEventListener('load',function(){var s=document.createElement('script');s.asyn
       <tbody>
         <tr><td>pc_consent_status (browser storage)</td><td>Proclassic (this site)</td><td>Remembers whether you accepted or declined cookies</td><td>Until you clear it</td><td>No (needed to respect your choice)</td></tr>
         <tr><td>pc_quote_cat, pc_qbar_closed (session storage)</td><td>Proclassic (this site)</td><td>Remembers the tyre type you picked and whether you closed the quote bar</td><td>Until you close the tab</td><td>No (needed for the site to work)</td></tr>
-        <tr><td>_ga</td><td>Google Analytics</td><td>Tells visits from the same browser apart, to count visitors</td><td>Up to 2 years</td><td>Yes</td></tr>
-        <tr><td>_ga_01BDQ5DF87</td><td>Google Analytics</td><td>Keeps track of the current visit</td><td>Up to 2 years</td><td>Yes</td></tr>
+        <tr><td>_ga</td><td>Google Analytics</td><td>Tells visits from the same browser apart, to count visitors</td><td>Up to 2 years</td><td>On by default; turned off if you click Decline</td></tr>
+        <tr><td>_ga_01BDQ5DF87</td><td>Google Analytics</td><td>Keeps track of the current visit</td><td>Up to 2 years</td><td>On by default; turned off if you click Decline</td></tr>
+        <tr><td>_fbp</td><td>Meta (Facebook)</td><td>Measures visits from our Facebook and Instagram adverts and enquiries made after them</td><td>Up to 90 days</td><td>Yes (only after you click Accept)</td></tr>
       </tbody>
     </table>
-    <p>Google Analytics is loaded through Google Tag Manager. We don&rsquo;t use advertising or social-media tracking cookies on this website. Links to WhatsApp, Facebook, X and LinkedIn open those services, which have their own cookie policies.</p>
+    <p>Google Tag Manager and the Meta Pixel are only loaded after you click Accept. Links to WhatsApp, Facebook, X and LinkedIn open those services, which have their own cookie policies.</p>
 
     <h2>Other ways to control cookies</h2>
     <p>You can also block or delete cookies in your browser settings. The site still works if you do, but you may see the cookie banner again.</p>
@@ -83,6 +84,6 @@ addEventListener('load',function(){var s=document.createElement('script');s.asyn
 })();
 </script>
 <div id="site-footer"></div>
-<script src="/assets/js/site.js?v=20261123" defer></script>
+<script src="/assets/js/site.js?v=20261123b" defer></script>
 </body>
 </html>

@@ -29,8 +29,8 @@
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
-try{ if(localStorage.getItem('pc_consent_status')==='granted'){ gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}); } }catch(e){}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',wait_for_update:500});
+try{ if(localStorage.getItem('pc_consent_status')==='granted'){ gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}); } else if(localStorage.getItem('pc_consent_status')==='denied'){ gtag('consent','update',{analytics_storage:'denied'}); } }catch(e){}
 </script>
 <!-- Google tag: GA4 property "proclassicgroup.com - GA4" (G-01BDQ5DF87), where the key events are set up -->
 <script>
@@ -204,6 +204,6 @@ addEventListener('load',function(){var go=function(){var s=document.createElemen
   <a href="/#quote" class="mbar__quote" data-cta="mbar_quote">Get a Quote</a>
 </nav>
 
-<script src="../../assets/js/site.js?v=20261123" defer></script>
+<script src="../../assets/js/site.js?v=20261123b" defer></script>
 </body>
 </html>

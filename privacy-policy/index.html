@@ -14,8 +14,8 @@
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
-try{ if(localStorage.getItem('pc_consent_status')==='granted'){ gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}); } }catch(e){}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted',wait_for_update:500});
+try{ if(localStorage.getItem('pc_consent_status')==='granted'){ gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}); } else if(localStorage.getItem('pc_consent_status')==='denied'){ gtag('consent','update',{analytics_storage:'denied'}); } }catch(e){}
 gtag('js', new Date()); gtag('config','G-01BDQ5DF87',{page_title:'Privacy Policy'});
 addEventListener('load',function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-01BDQ5DF87';document.head.appendChild(s);});
 </script>
@@ -59,7 +59,7 @@ addEventListener('load',function(){var s=document.createElement('script');s.asyn
     <ul>
       <li><strong>Quote requests.</strong> When you use a quote form we collect the tyre type, size, vehicle and quantity you ask about, your name, your WhatsApp or phone number, your company (optional), your nearest branch or delivery choice, whether you ticked the consent and offers boxes, the page you sent the form from and the time.</li>
       <li><strong>Messages.</strong> If you contact us by WhatsApp, phone or email, we receive your number or email address and whatever you choose to tell us.</li>
-      <li><strong>Website usage.</strong> If you click <em>Accept</em> on our cookie banner, Google Analytics records how the site is used (pages viewed, approximate location, device and browser, and clicks on our WhatsApp, phone and email links). If you click <em>Decline</em> or make no choice, no analytics cookies are set; Google may still receive basic signals that a page was viewed, without cookies. See our <a href="/cookie-policy/">Cookie Policy</a>.</li>
+      <li><strong>Website usage.</strong> Google Analytics records how the site is used (pages viewed, approximate location, device and browser, and clicks on our WhatsApp, phone and email links). If you click <em>Accept</em> on our cookie banner, the Meta (Facebook) Pixel also records visits and enquiries so we can measure our Facebook and Instagram adverts. If you click <em>Decline</em>, both are turned off; Google may still receive basic signals that a page was viewed, without cookies. See our <a href="/cookie-policy/">Cookie Policy</a>.</li>
       <li><strong>Hosting logs.</strong> Our website host receives your IP address and browser details when you load a page, as all websites do.</li>
     </ul>
     <p>We do not ask for ID numbers, payment card details or other sensitive information on this website.</p>
@@ -68,7 +68,8 @@ addEventListener('load',function(){var s=document.createElement('script');s.asyn
     <ul>
       <li>To answer your quote request, check stock and prices, and arrange fitment, collection or delivery.</li>
       <li>To send you tyre offers and stock updates, but <strong>only</strong> if you ticked the optional offers box. You can stop these at any time.</li>
-      <li>To understand how the website is used and improve it (only with your cookie consent).</li>
+      <li>To understand how the website is used and improve it (you can turn this off with Decline on the cookie banner).</li>
+      <li>To measure our Facebook and Instagram adverts (only if you click Accept on the cookie banner).</li>
       <li>To keep business, tax and accounting records required by law if you buy from us.</li>
     </ul>
     <p>We rely on your consent (the boxes on our forms and the cookie banner), on steps you ask us to take before buying, and on our legal obligations. You can withdraw consent at any time; this does not affect anything we did before you withdrew it.</p>
@@ -78,14 +79,15 @@ addEventListener('load',function(){var s=document.createElement('script');s.asyn
     <ul>
       <li><strong>Web3Forms</strong>, which delivers quote-form submissions to our email inbox.</li>
       <li><strong>WhatsApp (Meta)</strong>, when you choose to message us on WhatsApp.</li>
-      <li><strong>Google</strong> (Google Analytics and Google Tag Manager), for website statistics, only with your cookie consent.</li>
+      <li><strong>Google</strong> (Google Analytics and Google Tag Manager), for website statistics. Google Tag Manager only loads with your cookie consent.</li>
+      <li><strong>Meta</strong> (Facebook Pixel), to measure our adverts, only with your cookie consent.</li>
       <li><strong>GitHub</strong>, which hosts this website.</li>
       <li>The email service we use to receive and answer your messages.</li>
       <li>Authorities, where the law requires it.</li>
     </ul>
 
     <h2>Information sent outside Zimbabwe</h2>
-    <p>The services above run on servers outside Zimbabwe (for example in the European Union and the United States). When you send a quote request, message us on WhatsApp or accept analytics cookies, your information is processed on those servers. We use these providers only for the purposes above, and each has its own security measures and data-protection terms.</p>
+    <p>The services above run on servers outside Zimbabwe (for example in the European Union and the United States). When you visit the site, send a quote request, message us on WhatsApp or accept cookies, your information is processed on those servers. We use these providers only for the purposes above, and each has its own security measures and data-protection terms.</p>
 
     <h2>How long we keep it</h2>
     <p>We keep quote requests and messages only for as long as we need them to answer you and follow up on your request, and then delete them. Sales and invoice records are kept for as long as tax law requires.</p>
@@ -113,6 +115,6 @@ addEventListener('load',function(){var s=document.createElement('script');s.asyn
   </div>
 </main>
 <div id="site-footer"></div>
-<script src="/assets/js/site.js?v=20261123" defer></script>
+<script src="/assets/js/site.js?v=20261123b" defer></script>
 </body>
 </html>

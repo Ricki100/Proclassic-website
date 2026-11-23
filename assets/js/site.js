@@ -81,7 +81,7 @@
 
   var cookie =
     '<div id="pc-cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent">' +
-      '<p>We use Google Analytics cookies (loaded through Google Tag Manager) to understand how the site is used. They are only set if you click Accept. See our <a href="/cookie-policy/">Cookie Policy</a> and <a href="/privacy-policy/">Privacy Policy</a>.</p>' +
+      '<p>We use Google Analytics to count visits and improve this site. If you click Accept, we also use Meta (Facebook) and Google Tag Manager to measure our adverts. Click Decline to turn all of this off. See our <a href="/cookie-policy/">Cookie Policy</a> and <a href="/privacy-policy/">Privacy Policy</a>.</p>' +
       '<div class="btns"><button type="button" class="decline">Decline</button><button type="button" class="accept">Accept</button></div>' +
     '</div>';
 
@@ -127,7 +127,8 @@
     var open = nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', open);
   });
 
-  /* Consent + GTM gate (same behaviour as WPCode 3223/3229) */
+  /* Consent (23 Nov 2026): GA4 runs by default (cookies off only if the visitor clicks Decline);
+     GTM and the Meta Pixel load only after Accept. */
   function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function read(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function loadGTM() {
@@ -160,7 +161,9 @@
     loadGTM(); banner.classList.remove('show');
   });
   banner.querySelector('.decline').addEventListener('click', function () {
-    store('pc_consent_status', 'denied'); banner.classList.remove('show');
+    store('pc_consent_status', 'denied');
+    if (window.gtag) gtag('consent', 'update', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+    banner.classList.remove('show');
   });
 
   /* Click tracking: whatsapp_click, phone_click, email_click */
