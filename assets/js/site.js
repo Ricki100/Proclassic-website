@@ -251,6 +251,14 @@
           var out = await res.json();
           if (!res.ok || !out.success) throw new Error(out.message || 'Submission failed');
         }
+        try {
+          var mc = form.querySelector('[name="marketing-consent"]');
+          fetch('https://hook.eu1.make.com/66a03pntv9kcqhnyd2crw3pqlm4gz9tl', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
+            source: 'website', name: val('name'), phone: val('phone'), email: val('email'), company: val('company'),
+            category: val('tyre-category'), size: val('tyre-size'), quantity: val('quantity'), vehicle: val('vehicle'), branch: val('branch'),
+            marketingConsent: mc && mc.checked ? 'Yes' : 'No', page: location.href
+          }) }).catch(function () {});
+        } catch (x) {}
         try { if (window.gtag) gtag('event', 'generate_lead', { form_name: kind, method: 'whatsapp_quote', tyre_category: val('tyre-category'), quantity: val('quantity'), branch: val('branch') }); } catch (x) {}
         try { if (window.fbq) fbq('track', 'Lead', { content_name: 'Tyre quote', content_category: val('tyre-category') }); } catch (x) {}
         setSt('Request saved. Opening WhatsApp — just press send…', 'success');
