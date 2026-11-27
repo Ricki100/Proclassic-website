@@ -1,3 +1,5 @@
+/* force-https: GitHub Pages fallback until "Enforce HTTPS" is on */
+if (location.protocol === 'http:' && /(^|\.)proclassicgroup\.com$/.test(location.hostname)) { location.replace('https://' + location.host + location.pathname + location.search + location.hash); }
 /* Proclassic Tyres – shared header, footer, consent and tracking.
    Edit the header/footer HERE once and every page updates. */
 (function () {

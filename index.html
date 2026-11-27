@@ -20,7 +20,7 @@
 <link rel="icon" href="assets/images/favicon.png">
 <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/images/tyre-1100.webp" imagesrcset="assets/images/tyre-600.webp 600w, assets/images/tyre-1100.webp 1100w" imagesizes="(max-width:767px) 90vw, 50vw" fetchpriority="high">
-<link rel="stylesheet" href="assets/css/style.css?v=20261018a">
+<link rel="stylesheet" href="assets/css/style.css?v=20261127">
 
 <!-- Consent Mode defaults MUST run before any Google tag -->
 <script>document.documentElement.className+=" js";</script>
@@ -72,7 +72,7 @@ addEventListener('load',function(){var go=function(){var s=document.createElemen
     <ul class="wrap trust__list">
       <li data-aos="fade-up" data-aos-delay="0"><span class="tick" aria-hidden="true"></span>10,000+ tyres installed</li>
       <li data-aos="fade-up" data-aos-delay="100"><span class="tick" aria-hidden="true"></span>Serving Zimbabwe since 1996</li>
-      <li data-aos="fade-up" data-aos-delay="200"><span class="tick" aria-hidden="true"></span>Harare &amp; Mutare Branches</li>
+      <li data-aos="fade-up" data-aos-delay="200"><a href="/branch-locator/" data-cta="trust_branches"><span class="tick" aria-hidden="true"></span>Harare &amp; Mutare Branches</a></li>
       <li data-aos="fade-up" data-aos-delay="300"><span class="tick" aria-hidden="true"></span>Nationwide Delivery</li>
     </ul>
   </section>
@@ -131,6 +131,12 @@ addEventListener('load',function(){var go=function(){var s=document.createElemen
         <input type="hidden" name="consent-recorded" id="consent-recorded" value="">
         <input type="hidden" name="page" id="quote-page" value="">
         <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="quote__fast">
+          <a class="btn btn--block" href="https://wa.me/263716194485?text=Hi%20Proclassic%2C%20I%E2%80%99d%20like%20a%20tyre%20price.%0ATyre%20size%3A%20%0AQuantity%3A%20%0AVehicle%20%2F%20machine%3A%20" target="_blank" rel="noopener" data-cta="form_whatsapp_direct"><span class="wa-ico" aria-hidden="true"></span>Chat on WhatsApp now</a>
+          <p class="quote__fast-note">Fastest: send your tyre size and quantity straight to our sales team.</p>
+          <p class="quote__or"><span>or fill in the details below</span></p>
+        </div>
 
         <fieldset class="chips">
           <legend>What tyres do you need? <span class="req">*</span></legend>
@@ -198,12 +204,12 @@ addEventListener('load',function(){var go=function(){var s=document.createElemen
     <div class="wrap">
       <h2 class="section-title" data-aos="fade-up">What We Offer</h2>
       <div class="offer__grid">
-        <article class="card" data-aos="fade-up" data-aos-delay="0"><h4>Tyre Supply Solutions</h4><p>We supply a wide range of high-quality tyres for passenger vehicles, buses, trucks, agricultural machinery, and heavy equipment &mdash; sourced for durability, safety, and value on Zimbabwean roads.</p></article>
-        <article class="card" data-aos="fade-up" data-aos-delay="80"><h4>Professional Tyre Fitment &amp; Balancing</h4><p>Expert fitting, balancing, and pressure checks to ensure optimal performance, longer tyre life, and safer handling for every vehicle type.</p></article>
-        <article class="card" data-aos="fade-up" data-aos-delay="160"><h4>Fleet Management Support</h4><p>Tailored tyre solutions for transport operators, farms, and businesses &mdash; helping you reduce downtime, control costs, and keep your fleet road-ready.</p></article>
-        <article class="card" data-aos="fade-up" data-aos-delay="240"><h4>Agricultural &amp; Industrial Support</h4><p>Specialist support for farming, construction, mining, and industrial operations &mdash; including tyre selection for loaders, tractors, forklifts, and OTR equipment.</p></article>
-        <article class="card" data-aos="fade-up" data-aos-delay="320"><h4>Consultation &amp; Tyre Advisory</h4><p>Not sure which tyre you need? Our experts help you choose the right tyre size, type, and application based on your vehicle, load, and operating conditions.</p></article>
-        <article class="card" data-aos="fade-up" data-aos-delay="400"><h4>Wholesale &amp; Bulk Supply</h4><p>Reliable bulk supply for dealers and large operations, with competitive pricing, consistent availability, and dependable delivery support.</p></article>
+        <a class="card" href="#quote" data-cta="offer_supply" data-aos="fade-up" data-aos-delay="0"><h4>Tyre Supply Solutions</h4><p>We supply a wide range of high-quality tyres for passenger vehicles, buses, trucks, agricultural machinery, and heavy equipment &mdash; sourced for durability, safety, and value on Zimbabwean roads.</p><span class="card__more">Get a quote &rarr;</span></a>
+        <a class="card" href="/branch-locator/" data-cta="offer_fitment" data-aos="fade-up" data-aos-delay="80"><h4>Professional Tyre Fitment &amp; Balancing</h4><p>Expert fitting, balancing, and pressure checks to ensure optimal performance, longer tyre life, and safer handling for every vehicle type.</p><span class="card__more">Find a branch &rarr;</span></a>
+        <a class="card" href="/tyre-guides/fleet-tyres-delivery-trucks-zimbabwe/" data-cta="offer_fleet" data-aos="fade-up" data-aos-delay="160"><h4>Fleet Management Support</h4><p>Tailored tyre solutions for transport operators, farms, and businesses &mdash; helping you reduce downtime, control costs, and keep your fleet road-ready.</p><span class="card__more">Fleet tyre guide &rarr;</span></a>
+        <a class="card" href="/agricultural-tyres/" data-cta="offer_agric" data-aos="fade-up" data-aos-delay="240"><h4>Agricultural &amp; Industrial Support</h4><p>Specialist support for farming, construction, mining, and industrial operations &mdash; including tyre selection for loaders, tractors, forklifts, and OTR equipment.</p><span class="card__more">Agricultural tyres &rarr;</span></a>
+        <a class="card" href="https://wa.me/263716194485?text=Hi%20Proclassic%2C%20I%E2%80%99d%20like%20advice%20on%20the%20right%20tyre%20for%20my%20vehicle." target="_blank" rel="noopener" data-cta="offer_advice" data-aos="fade-up" data-aos-delay="320"><h4>Consultation &amp; Tyre Advisory</h4><p>Not sure which tyre you need? Our experts help you choose the right tyre size, type, and application based on your vehicle, load, and operating conditions.</p><span class="card__more">Ask on WhatsApp &rarr;</span></a>
+        <a class="card" href="#quote" data-cta="offer_bulk" data-aos="fade-up" data-aos-delay="400"><h4>Wholesale &amp; Bulk Supply</h4><p>Reliable bulk supply for dealers and large operations, with competitive pricing, consistent availability, and dependable delivery support.</p><span class="card__more">Request bulk pricing &rarr;</span></a>
       </div>
     </div>
   </section>
@@ -242,6 +248,6 @@ addEventListener('load',function(){var go=function(){var s=document.createElemen
   <a href="#quote" class="mbar__quote" data-cta="mbar_quote">Get a Quote</a>
 </nav>
 
-<script src="assets/js/site.js?v=20261127" defer></script>
+<script src="assets/js/site.js?v=20261127b" defer></script>
 </body>
 </html>
