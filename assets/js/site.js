@@ -76,7 +76,7 @@ if (location.protocol === 'http:' && /(^|\.)proclassicgroup\.com$/.test(location
         '</ul></div>' +
       '</div>' +
       '<div class="wrap footer__bottom">' +
-        '<span>&copy; ' + year + ' Proclassic Tyres. All rights reserved.</span>' +
+        '<span>&copy; ' + year + ' Proclassic Tyres. All rights reserved. &middot; Website by <a href="https://www.tiktok.com/@rickichitagu" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Ricardo Chitagu</a></span>' +
         '<nav><a href="/privacy-policy/">Privacy Policy</a><a href="/cookie-policy/">Cookie Policy</a><a href="/branch-locator/">Find us</a></nav>' +
       '</div>' +
     '</footer>';
